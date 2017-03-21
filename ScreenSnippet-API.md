@@ -10,6 +10,16 @@ The initial implementation of the ScreenSnippet API uses [html2canvas](https://h
 
 > This script [html2canvas] allows you to take "screenshots" of webpages or parts of it, directly on the users browser. The screenshot is based on the DOM and as such may not be 100% accurate to the real representation as it does not make an actual screenshot, but builds the screenshot based on the information available on the page.
 
+#### Update (21st March 2017)
+
+The Electron API now uses [win.capturePage](https://electron.atom.io/docs/api/browser-window/#wincapturepagerect-callback) and the OpenFin API now uses [window.getSnapshot](http://cdn.openfin.co/jsdocs/stable/tutorial-window.getSnapshot.html). Currently, internally, OpenFin's `window.getSnapshot` uses `win.capturePage`, so the functionality is very similar.
+
+The `capture()` method returns a promise which resolves to a base64-encoded PNG [Data URI](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) string with contains the captured image. For example:
+
+```
+data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAADElEQVQImWNgoBMAAABpAAFEI8ARAAAAAElFTkSuQmCC
+```
+
 ### Limitations
 
 The initial implementation only captures the content within the current host window; it does not allow the content of multiple windows, or content outside of the host application to be captured. [html2canvas's limitations](https://html2canvas.hertzen.com/documentation.html#limitations) include:
