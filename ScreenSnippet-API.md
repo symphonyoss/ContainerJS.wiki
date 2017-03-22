@@ -34,8 +34,8 @@ The initial implementation only captures the content within the current host win
 
 Electron has [desktopCapturer](https://electron.atom.io/docs/api/desktop-capturer/), which supports various `sources`, included windows and screens (allowing content outside the bounds of the application to be captured). However, due to the requirement of enabling the sandbox in Electron's BrowserWindow, this API is unavailable.
 
-Electron also has [win.capturePage](https://electron.atom.io/docs/api/browser-window/#wincapturepagerect-callback). This does not retrieve content outside the bounds of the window, but may be an alternative to using html2canvas - this is worth exploring further.
+Electron also has [win.capturePage](https://electron.atom.io/docs/api/browser-window/#wincapturepagerect-callback). This does not retrieve content outside the bounds of the window, but may be an alternative to using html2canvas.
 
 ### OpenFin
 
-OpenFin has [window.getSnapshot](http://cdn.openfin.co/jsdocs/stable/tutorial-window.getSnapshot.html), which gets a base64 encoded PNG snapshot of the window. This does not retrieve content outside the bounds of the window, but may be an alternative to using html2canvas - this is worth exploring further.
+OpenFin has [window.getSnapshot](http://cdn.openfin.co/jsdocs/stable/tutorial-window.getSnapshot.html), which gets a base64 encoded PNG snapshot of the window. This does not retrieve content outside the bounds of the window, but may be an alternative to using html2canvas.
