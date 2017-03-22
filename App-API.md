@@ -1,5 +1,3 @@
-# App API
-
 The App API provides information and control for the application's lifecycle.
 
 ## Initial implementation
