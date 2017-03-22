@@ -10,3 +10,5 @@ The initial attempt to create windows was by using `window.open()`. However, thi
 * **Electron** - Sends a synchronous `ipc` call, which returns the new window object as an independent window. Can be passed `child=yes` as a feature to create the new window as a child of the main window.
 * **OpenFin** - Creates a new application via `fin.desktop.Application` by default, which runs completely independently from the main window. If `child=yes` is specified in features, a new window is created via `fin.desktop.Window` which creates a new window as a child of the current window.
 * **Browser** - Still uses window.open (as there is no concept of a child window in the browser). Ignores any child feature passed to it.
+
+The window object also has a static method `getCurrentWindowId()` (Electron, OpenFin) which returns the id needed for the messaging API.
