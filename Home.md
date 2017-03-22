@@ -10,3 +10,4 @@ The following broad areas are being explored:
 * **ScreenSnippet**- the initial exploration has been started, see the [related notes](https://github.com/ScottLogic/ssf-desktop-wrapper/wiki/ScreenSnippet-API), however this does not perform full screen capture. This is something we will re-visit when elaborating this API.
 * **Window** - an initial implementation that allows new windows to be created has been completed, notes to follow ...
 * **Messaging** - this is currently in progress
+* **App** - an initial implementation that provides information and control for the application's lifecycle, see the [related notes](https://github.com/ScottLogic/ssf-desktop-wrapper/wiki/App-API)
