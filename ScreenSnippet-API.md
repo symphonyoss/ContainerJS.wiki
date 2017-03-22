@@ -1,5 +1,3 @@
-# ScreenSnippet API
-
 See [ScreenSnippet API on Confluence](https://symphonyoss.atlassian.net/wiki/display/WGDWAPI/ScreenSnippet+API) for more information.
 
 > The ScreenSnippet API is used to capture a snippet of their desktop (unconstrained by the host application window) and highlight portions of this snippet so it can then be consumed by the host application.  This functionality is similar to the Windows Screen Snippet tool when used in rectangle capture mode.  This lets a user captures portions of the Windows Desktop, highlight aspects of the image and then save this image for sharing.
