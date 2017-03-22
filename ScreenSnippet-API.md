@@ -12,7 +12,7 @@ The initial implementation of the ScreenSnippet API uses [html2canvas](https://h
 
 #### Update (21st March 2017)
 
-The Electron API now uses [win.capturePage](https://electron.atom.io/docs/api/browser-window/#wincapturepagerect-callback) and the OpenFin API now uses [window.getSnapshot](http://cdn.openfin.co/jsdocs/stable/tutorial-window.getSnapshot.html). Currently, internally, OpenFin's `window.getSnapshot` uses `win.capturePage`, so the functionality is very similar - only only the content within the current host window is captured.
+The Electron API now uses [win.capturePage](https://electron.atom.io/docs/api/browser-window/#wincapturepagerect-callback) and the OpenFin API now uses [window.getSnapshot](http://cdn.openfin.co/jsdocs/stable/tutorial-window.getSnapshot.html). Currently, internally, OpenFin's `window.getSnapshot` uses `win.capturePage`, so the functionality is very similar - only the content within the current host window is captured.
 
 The `capture()` method returns a promise which resolves to a base64-encoded PNG [Data URI](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs) string with contains the captured image. For example:
 
