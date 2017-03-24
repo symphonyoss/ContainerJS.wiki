@@ -16,3 +16,5 @@ Initialy, OpenFin's implementation was followed. However, electron has no concep
 A number of ways of implementing browser window to window messaging were discussed. Initially, messaging was done via `window.postMessage`, which worked well between the creating window and the created window, but was unable to send messages to windows that were not created from or by the current window. For example, window W1 creates 2 windows, W2 and W3. Using this method, W2 and W3 cannot send messages between each other, without going through W1.
 
 The second method was to use `localStorage` and add a listener for when the storage changes. This seemed promising as the logic for window name/topic filtering could be done in the listener. However, in Chrome and FireFox, the `storage` event did not fire in windows created via `window.open` when any features are passed in as an argument. Because of this limitation, the first implementation was chosen.
+
+A third option that was looked at was WebRTC, but sending messages using this required using websockets and a server, (see here)[https://codelabs.developers.google.com/codelabs/webrtc-web/#6], which was out of scope of this API.
