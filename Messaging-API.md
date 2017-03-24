@@ -17,4 +17,4 @@ A number of ways of implementing browser window to window messaging were discuss
 
 The second method was to use `localStorage` and add a listener for when the storage changes. This seemed promising as the logic for window name/topic filtering could be done in the listener. However, in Chrome and FireFox, the `storage` event did not fire in windows created via `window.open` when any features are passed in as an argument. Because of this limitation, the first implementation was chosen.
 
-A third option that was looked at was WebRTC, but sending messages using this required using websockets and a server, (see here)[https://codelabs.developers.google.com/codelabs/webrtc-web/#6], which was out of scope of this API.
+A third option that was looked at was WebRTC, but sending messages using this required using websockets and a server, [see here](https://codelabs.developers.google.com/codelabs/webrtc-web/#6), which was out of scope of this API.
