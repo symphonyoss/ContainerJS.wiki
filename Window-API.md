@@ -11,6 +11,6 @@ The initial attempt to create windows was by using `window.open()`. However, thi
 * **OpenFin** - Creates a new application via `fin.desktop.Application` by default, which runs completely independently from the main window. If `child=yes` is specified in features, a new window is created via `fin.desktop.Window` which creates a new window as a child of the current window.
 * **Browser** - Still uses window.open (as there is no concept of a child window in the browser). Ignores any child feature passed to it.
 
-All of the window implementations support blur, focus and close, as well as Electron and OpenFin supporting show and hide. The browser does not have any way of showing or hiding a window, even one that was created by the current window.
+All of the window implementations support blur, focus and close, as well as Electron and OpenFin supporting show and hide. The browser does not have any way of showing or hiding a window, even one that was created by the current window. _Note: The Electron implementation of these methods is currently synchronous, whereas OpenFin uses asynchronous calls. This will be changed in the future to make the API consistent._
 
 The window object also has static methods `getCurrentWindowId()` and `getCurrentWindow()`.
