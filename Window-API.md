@@ -17,3 +17,5 @@ The window object also has static methods `getCurrentWindowId()` and `getCurrent
 
 ## Window Options
 Currently the shared options between Electron and OpenFin are implemented using the Electron names. Browser however, overrides most options sent to it using the users options so it only appears that width and height work.
+
+A table of supported options and methods can be found [here](https://github.com/ScottLogic/ssf-desktop-wrapper/blob/master/packages/api-specification/src/window/window-api-compatability.md). It also shows what methods they use from Electron and OpenFin.
