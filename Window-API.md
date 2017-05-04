@@ -1,4 +1,4 @@
-The window API is used to create new windows, including child windows.
+The window API is used to create new windows, including child windows. See the [API documentation](https://symphonyoss.github.io/containerjs/docs/window) for more information.
 
 ## Initial Implementation
 The initial attempt to create windows was by using `window.open()`. However, this implementation was inconsistent between Electron, OpenFin and the browser:
